@@ -1,48 +1,53 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=180&section=header&text=Natra%20Lokesh&fontSize=44&fontColor=FFFFFF&fontAlignY=45&animation=fadeIn" alt="Natra Lokesh" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:0A192F,60:112240,100:1D3557&height=190&section=header&text=Natra%20Lokesh&fontSize=46&fontColor=F5B83D&fontAlignY=42&animation=fadeIn" alt="Natra Lokesh" />
 
-### Full-Stack &nbsp;·&nbsp; Mobile Developer
+### Software Developer
+
+<sub>Full-Stack &nbsp;·&nbsp; Mobile &nbsp;·&nbsp; AI-Assisted Development</sub>
 
 <a href="https://www.natralokesh.in/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Python+%C2%B7+Django+REST+Framework+APIs;React+19+%C2%B7+React+Native+%C2%B7+Expo;Node.js+%C2%B7+MongoDB+%C2%B7+Supabase;Playwright+%C2%B7+AI-assisted+Development" alt="Typing tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=F5B83D&center=true&vCenter=true&width=600&lines=Full-Stack+Web+and+Mobile+Applications;React+%C2%B7+React+Native+%C2%B7+Node.js;Python+%C2%B7+Django+REST+Framework;Playwright+%C2%B7+AI-assisted+Development" alt="Typing tagline" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Available%20for-Full%20Stack%20%26%20Mobile%20Roles-22C55E?style=flat-square" alt="Available for roles" />
+<img src="https://img.shields.io/badge/Open%20to-Full%20Stack%20and%20Mobile%20Roles-F5B83D?style=flat-square&labelColor=0A192F" alt="Open to roles" />
+<img src="https://img.shields.io/badge/Location-Andhra%20Pradesh%2C%20India-1D3557?style=flat-square&labelColor=0A192F" alt="Location" />
 
 <br/><br/>
 
-<a href="https://www.natralokesh.in/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.natralokesh.in/Natra-Lokesh-Resume.pdf"><img src="https://img.shields.io/badge/RESUME-0F172A?style=for-the-badge&logo=readdotcv&logoColor=22D3EE" alt="Resume" /></a>
-<a href="mailto:lokeshvarmakshatriya@gmail.com"><img src="https://img.shields.io/badge/HIRE%20ME-22C55E?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me" /></a>
+<a href="https://www.natralokesh.in/"><img src="https://img.shields.io/badge/PORTFOLIO-F5B83D?style=for-the-badge&logo=googlechrome&logoColor=0A192F" alt="Portfolio" /></a>
+<a href="https://www.natralokesh.in/Natra-Lokesh-Resume.pdf"><img src="https://img.shields.io/badge/RESUME-112240?style=for-the-badge&logo=readdotcv&logoColor=F5B83D" alt="Resume" /></a>
+<a href="mailto:lokeshvarmakshatriya@gmail.com"><img src="https://img.shields.io/badge/HIRE%20ME-1D3557?style=for-the-badge&logo=gmail&logoColor=F5B83D" alt="Hire me" /></a>
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F5B83D,100:0A192F&height=2" alt="" />
 
 ## 👨‍💻 About Me
 
-I'm **Natra Lokesh**, a full-stack and React Native developer from Peravaram, Andhra Pradesh, India. I build fast web applications with **React** and cross-platform mobile apps with **React Native and Expo**, backed by scalable APIs in **Python (Django REST Framework)** and **Node.js (Express)**, with data stored in **MongoDB**, **Supabase** and **Firebase**.
+I'm **Natra Lokesh**, a software developer from Peravaram, Andhra Pradesh, India. I build fast web applications with **React** and cross-platform mobile apps with **React Native and Expo**, backed by scalable APIs in **Python (Django REST Framework)** and **Node.js (Express)**, with data stored in **MongoDB**, **Supabase** and **Firebase**.
 
 I connect clean interface design with solid engineering, and I use AI-assisted tools and Playwright testing to ship faster and more reliably.
 
-- 💼 **Full-Stack Developer Intern** at Godavari Wave Technologies, Rajahmundry
-- 🎓 **B.Com**, Andhra University (Online Degree), expected 2029
-- 🏅 **AI Fluency for Builders** (Anthropic Academy) and **Networking** (Cisco Networking Academy) certified
-- 📍 Peravaram, Andhra Pradesh, India 🇮🇳
+> 💼 **Full-Stack Developer Intern** at Godavari Wave Technologies, Rajahmundry
+> 🎓 **B.Com**, Andhra University (Online Degree), expected 2029
+> 🏅 **AI Fluency for Builders** (Anthropic Academy) · **Networking** (Cisco Networking Academy)
+> 📍 Peravaram, Andhra Pradesh, India 🇮🇳
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F5B83D,100:0A192F&height=2" alt="" />
 
 ## 🧭 Engineering Principles
 
-- **Clean architecture:** modular, maintainable code with reusable components and solid error handling
-- **Mobile-first design:** responsive layouts that work well on every screen size
-- **Performance:** lightweight bundles, lazy loading and fast API responses
-- **Quality:** version control, API testing and end-to-end tests for dependable releases
+| | |
+|:--|:--|
+| 🏗️ **Clean architecture** | Modular, maintainable code with reusable components and solid error handling |
+| 📱 **Mobile-first design** | Responsive layouts that work well on every screen size |
+| ⚡ **Performance** | Lightweight bundles, lazy loading and fast API responses |
+| ✅ **Quality** | Version control, API testing and end-to-end tests for dependable releases |
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F5B83D,100:0A192F&height=2" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -69,8 +74,8 @@ I connect clean interface design with solid engineering, and I use AI-assisted t
 
 **Testing**<br>
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-<img src="https://img.shields.io/badge/E2E%20%26%20API%20Testing-0F172A?style=flat-square" alt="E2E and API testing" />
-<img src="https://img.shields.io/badge/AI--Assisted%20Testing-7C3AED?style=flat-square" alt="AI-assisted testing" />
+<img src="https://img.shields.io/badge/E2E%20and%20API%20Testing-112240?style=flat-square&labelColor=0A192F" alt="E2E and API testing" />
+<img src="https://img.shields.io/badge/AI--Assisted%20Testing-F5B83D?style=flat-square&labelColor=0A192F" alt="AI-assisted testing" />
 
 **Developer Tools**<br>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&perline=9" alt="Dev tools" />
@@ -102,7 +107,7 @@ I connect clean interface design with solid engineering, and I use AI-assisted t
 <img src="https://img.shields.io/badge/Grok-000000?style=flat-square&logo=x&logoColor=white" alt="Grok" />
 <img src="https://img.shields.io/badge/Perplexity-1FB8CD?style=flat-square&logo=perplexity&logoColor=white" alt="Perplexity" />
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F5B83D,100:0A192F&height=2" alt="" />
 
 ## 🎓 Education and Certifications
 
@@ -110,13 +115,13 @@ I connect clean interface design with solid engineering, and I use AI-assisted t
 - 🏅 **AI Fluency for Builders** · Anthropic Academy
 - 🌐 **Networking (Cisco Packet Tracer)** · Cisco Networking Academy
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F5B83D,100:0A192F&height=2" alt="" />
 
 ## 📊 GitHub Activity
 
 <div align="center">
 
-<img width="100%" src="https://streak-stats.demolab.com/?user=lokesh-varma28&theme=dark&hide_border=true&background=0F0C29&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&sideLabels=E5E7EB&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=9CA3AF" alt="GitHub streak" />
+<img width="100%" src="https://streak-stats.demolab.com/?user=lokesh-varma28&theme=dark&hide_border=true&background=0A192F&ring=F5B83D&fire=F5B83D&currStreakLabel=F5B83D&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=9CA3AF" alt="GitHub streak" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lokesh-varma28/lokesh-varma28/output/github-snake-dark.svg" />
@@ -126,7 +131,7 @@ I connect clean interface design with solid engineering, and I use AI-assisted t
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:F5B83D,100:0A192F&height=2" alt="" />
 
 <div align="center">
 
@@ -136,7 +141,7 @@ I connect clean interface design with solid engineering, and I use AI-assisted t
 
 <br/><br/>
 
-<a href="https://www.natralokesh.in/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.natralokesh.in/"><img src="https://img.shields.io/badge/Portfolio-F5B83D?style=for-the-badge&logo=googlechrome&logoColor=0A192F" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/natra-lokesh-493bb63a2"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:lokeshvarmakshatriya@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -150,4 +155,4 @@ I connect clean interface design with solid engineering, and I use AI-assisted t
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:0F0C29&height=90&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:1D3557,60:112240,100:0A192F&height=90&section=footer" alt="" />
