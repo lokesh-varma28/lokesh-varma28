@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=200&section=header&text=Natra%20Lokesh&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20%26%20Mobile%20Developer&descSize=16&descAlignY=60&descColor=22D3EE&animation=fadeIn" alt="Natra Lokesh" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=180&section=header&text=Natra%20Lokesh&fontSize=44&fontColor=FFFFFF&fontAlignY=45&animation=fadeIn" alt="Natra Lokesh" />
+
+### Full-Stack &nbsp;·&nbsp; Mobile Developer
 
 <a href="https://www.natralokesh.in/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Python+%C2%B7+Django+REST+Framework+APIs;React+19+%C2%B7+React+Native+%C2%B7+Expo;Node.js+%C2%B7+MongoDB+%C2%B7+Supabase;Playwright+%C2%B7+AI-assisted+Development" alt="Typing tagline" />
